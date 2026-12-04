@@ -8,8 +8,10 @@ interface Props {
   hero: HeroContent | null;
 }
 
-// eslint-disable-next-line @typescript-eslint/no-unused-vars
-export default function HomeSection(_props: Props) {
+export default function HomeSection({ hero }: Props) {
+  // The release picked as featured in the admin, linked to its landing page.
+  const featured = hero?.featured_release?.slug ? hero.featured_release : null;
+  const featuredBy = featured?.artists?.map(a => a.name).join(' & ');
   const scrollTo = useScrollToSection();
   const [showPlay, setShowPlay] = useState(false);
   const [playing, setPlaying] = useState(false);
@@ -94,6 +96,26 @@ export default function HomeSection(_props: Props) {
 
         {/* Buttons + social links */}
         <div className="relative z-20 w-full max-w-4xl mx-auto pb-20">
+          {featured && (
+            <motion.a
+              href={`/r/${featured.slug}`}
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.2 }}
+              className="group mx-auto mb-8 flex w-fit max-w-full items-center gap-3 border border-[#111] bg-[#FAFAFA] p-2 pr-5 text-left hover:bg-[#111] hover:text-[#FAFAFA] transition-colors"
+            >
+              {featured.artwork_url && (
+                <img src={featured.artwork_url} alt="" className="h-12 w-12 flex-shrink-0 object-cover" />
+              )}
+              <span className="min-w-0">
+                <span className="block text-[9px] font-semibold tracking-[0.3em] uppercase text-[#C8302B]">New release</span>
+                <span className="block truncate text-sm font-semibold">
+                  {featuredBy ? `${featuredBy} — ${featured.title}` : featured.title}
+                </span>
+              </span>
+            </motion.a>
+          )}
+
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}

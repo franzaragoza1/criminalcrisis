@@ -33,8 +33,7 @@ export const seedArtists: SeedArtist[] = [
   },
   {
     name: 'Paolo Zou',
-    bio: 'Rome, Italy.
-Guitarist/producer.',
+    bio: 'Rome, Italy.\nGuitarist/producer.',
     photo_url: 'https://f4.bcbits.com/img/0023842919_23.jpg',
     social_links: {
       bandcamp: 'https://paolozou.bandcamp.com',

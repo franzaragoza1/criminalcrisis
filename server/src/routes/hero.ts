@@ -17,6 +17,14 @@ router.get('/', async (req, res) => {
     if (hero.featured_release_id) {
       const releaseResult = await pool.query('SELECT * FROM releases WHERE id = $1', [hero.featured_release_id]);
       featured_release = releaseResult.rows[0] || null;
+      if (featured_release) {
+        // The hero names who made it, so it needs the credits, not just the row.
+        const artistsResult = await pool.query(
+          `SELECT a.name FROM artists a JOIN release_artists ra ON ra.artist_id = a.id WHERE ra.release_id = $1`,
+          [featured_release.id]
+        );
+        featured_release = { ...featured_release, artists: artistsResult.rows };
+      }
     }
     res.json({ ...hero, featured_release });
   } catch (e: any) {
