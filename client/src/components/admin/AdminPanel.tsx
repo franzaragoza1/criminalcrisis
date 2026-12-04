@@ -88,7 +88,7 @@ function LinksEditor({ links, onChange }: { links: Record<string, string>; onCha
   const remove = (key: string) => { const next = { ...links }; delete next[key]; onChange(next); };
   const add = () => onChange({ ...links, '': '' });
 
-  const PLATFORM_PRESETS = ['Spotify', 'SoundCloud', 'Apple Music', 'Bandcamp', 'YouTube', 'Beatport'];
+  const PLATFORM_PRESETS = ['Spotify', 'Apple Music', 'YouTube Music', 'YouTube', 'TIDAL', 'Deezer', 'Amazon Music', 'SoundCloud', 'Bandcamp', 'Beatport', 'Traxsource'];
 
   return (
     <div className="space-y-2">
@@ -433,6 +433,10 @@ function ReleasesAdmin() {
             <div className="flex-1">
               <p className="text-sm font-medium text-[#111]">{r.title}</p>
               <p className="text-xs text-[#888]">{r.artists?.map(a => a.name).join(', ')}</p>
+              {/* The release's landing with every platform, built from these same links. */}
+              <a href={`/r/${r.slug}`} target="_blank" rel="noopener noreferrer" className="text-xs text-[#888] underline hover:text-[#C8302B] transition-colors">
+                criminalcrisis.com/r/{r.slug}
+              </a>
             </div>
             <div className="flex items-center gap-3">
               {confirmDelete === r.id ? (

@@ -32,6 +32,17 @@ export const seedArtists: SeedArtist[] = [
     social_links: { bandcamp: 'https://joekoshin.bandcamp.com' },
   },
   {
+    name: 'Paolo Zou',
+    bio: 'Rome, Italy.
+Guitarist/producer.',
+    photo_url: 'https://f4.bcbits.com/img/0023842919_23.jpg',
+    social_links: {
+      bandcamp: 'https://paolozou.bandcamp.com',
+      instagram: 'https://www.instagram.com/paolozou/',
+      spotify: 'https://open.spotify.com/artist/2YABh3FK2RGPLD0AdlZ7Ss',
+    },
+  },
+  {
     name: 'Roaming Data',
     bio: 'UK.\ncontact/bookings - roamingdatasound@gmail.com',
     photo_url: 'https://f4.bcbits.com/img/0030728684_23.jpg',
@@ -49,6 +60,21 @@ export const seedArtists: SeedArtist[] = [
 ];
 
 export const seedReleases: SeedRelease[] = [
+  {
+    // Single out on streaming 2026-12-04; the Bandcamp release is the 3-track
+    // EP it opens, which completes on 2026-12-18.
+    title: 'Natural',
+    release_date: '2026-12-04',
+    artwork_url: 'https://f4.bcbits.com/img/a1971070987_5.jpg',
+    albumId: 1699556109,
+    url: 'https://paolozou.bandcamp.com/album/natural',
+    artistNames: ['Paolo Zou'],
+    tracklist: [
+      { name: 'Natural', id: 3625843706 },
+      { name: 'Natural (frankydrama Remix)', id: 74931499 },
+      { name: "You Don't Know Me Anymore (feat. victoria cece)", id: 2039388598 },
+    ],
+  },
   {
     title: 'Unfold',
     release_date: '2025-11-14',
