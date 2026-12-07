@@ -2,6 +2,8 @@
   "rewrites": [
     { "source": "/frankydrama", "destination": "/api/link-page?slug=frankydrama" },
     { "source": "/frankydrama/", "destination": "/api/link-page?slug=frankydrama" },
+    { "source": "/frankydrama/press", "destination": "/frankydrama/press/index.html" },
+    { "source": "/frankydrama/press/", "destination": "/frankydrama/press/index.html" },
     { "source": "/links", "destination": "/api/link-page?slug=links" },
     { "source": "/links/", "destination": "/api/link-page?slug=links" },
     { "source": "/r/:slug", "destination": "/api/release-page?slug=:slug" },

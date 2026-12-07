@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>frankydrama — Press Kit</title>
+<meta name="description" content="frankydrama press kit: bio & discography (PDF) and press photos.">
+<link rel="canonical" href="https://criminalcrisis.com/frankydrama/press">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="frankydrama — Press Kit">
+<meta property="og:description" content="Bio & discography (PDF) and press photos.">
+<meta property="og:url" content="https://criminalcrisis.com/frankydrama/press">
+<meta property="og:image" content="https://criminalcrisis.com/frankydrama/press/thumbs/frankydrama1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face {
+  font-family: 'ABCCamera';
+  src: url('/fonts/ABCCameraPlain-Bold-Trial.otf') format('opentype');
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #FAFAFA;
+  color: #111111;
+  font-family: 'ABCCamera', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  letter-spacing: -0.04em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+a { color: inherit; text-decoration: none; }
+
+.wrap {
+  width: 100%;
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 3.5rem 1.25rem 3rem;
+}
+@media (min-width: 40em) { .wrap { padding-top: 5rem; } }
+
+.identity { text-align: center; margin-bottom: 2.5rem; }
+.identity h1 {
+  margin: 0;
+  font-size: 2.75rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+@media (min-width: 40em) { .identity h1 { font-size: 3.5rem; } }
+.label {
+  margin: 0.75rem 0 0;
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #C0BABC;
+}
+
+.downloads {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  max-width: 30rem;
+  margin: 0 auto 3.5rem;
+}
+.btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  min-height: 3.5rem;
+  padding: 0.9rem 1.25rem;
+  border: 1px solid #111111;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-align: center;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.btn:hover, .btn:focus-visible { background: #111111; color: #FAFAFA; }
+.btn--lead { background: #111111; color: #FAFAFA; }
+.btn--lead:hover, .btn--lead:focus-visible { background: #C8302B; border-color: #C8302B; color: #FAFAFA; }
+.btn__note {
+  font-size: 0.5625rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  opacity: 0.6;
+}
+
+.section-title {
+  margin: 0 0 1.25rem;
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #C0BABC;
+  text-align: center;
+}
+
+/* Photos keep their own proportions: a promoter picks a crop for their
+   flyer, so the page should not crop for them. */
+.photos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  align-items: start;
+}
+@media (min-width: 36em) { .photos { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 56em) { .photos { grid-template-columns: 1fr 1fr 1fr; } }
+.photo { display: block; border: 1px solid #111111; }
+.photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #F0F0F0;
+}
+.photo__meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.7rem 0.85rem;
+  border-top: 1px solid #111111;
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.photo:hover .photo__meta, .photo:focus-visible .photo__meta { background: #111111; color: #FAFAFA; }
+.photo__meta span:last-child { opacity: 0.6; }
+
+.foot {
+  margin-top: 3.5rem;
+  text-align: center;
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+.foot a { border-bottom: 1px solid currentColor; padding-bottom: 0.1rem; }
+.foot a:hover { color: #C8302B; }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="identity">
+      <h1>frankydrama</h1>
+      <p class="label">Press Kit · DJ / Producer · Madrid, Spain</p>
+    </header>
+
+    <nav class="downloads" aria-label="Downloads">
+      <a class="btn btn--lead" href="/frankydrama/press/frankydrama-bio-discography.pdf" target="_blank" rel="noopener">
+        Bio &amp; Discography
+        <span class="btn__note">PDF · 600 KB</span>
+      </a>
+      <a class="btn" href="/frankydrama/press/frankydrama-press-photos.zip" download>
+        Download all photos
+        <span class="btn__note">ZIP · 7 photos · 7.8 MB</span>
+      </a>
+    </nav>
+
+    <section aria-labelledby="photos-title">
+      <h2 class="section-title" id="photos-title">Press photos — click to download full size</h2>
+      <div class="photos">
+        <a class="photo" href="/frankydrama/press/frankydrama1.jpg" download>
+          <img src="/frankydrama/press/thumbs/frankydrama1.jpg" width="720" height="900" alt="frankydrama press photo 1" decoding="async">
+          <span class="photo__meta"><span>Photo 1 ↓</span><span>1228 × 1535</span></span>
+        </a>
+        <a class="photo" href="/frankydrama/press/frankydrama2.jpg" download>
+          <img src="/frankydrama/press/thumbs/frankydrama2.jpg" width="720" height="900" alt="frankydrama press photo 2" decoding="async">
+          <span class="photo__meta"><span>Photo 2 ↓</span><span>1228 × 1535</span></span>
+        </a>
+        <a class="photo" href="/frankydrama/press/frankydrama3.jpg" download>
+          <img src="/frankydrama/press/thumbs/frankydrama3.jpg" width="900" height="720" alt="frankydrama press photo 3" decoding="async">
+          <span class="photo__meta"><span>Photo 3 ↓</span><span>1036 × 829</span></span>
+        </a>
+        <a class="photo" href="/frankydrama/press/frankydrama4.jpg" download>
+          <img src="/frankydrama/press/thumbs/frankydrama4.jpg" width="506" height="900" alt="frankydrama press photo 4" decoding="async">
+          <span class="photo__meta"><span>Photo 4 ↓</span><span>1085 × 1930</span></span>
+        </a>
+        <a class="photo" href="/frankydrama/press/frankydrama5.jpg" download>
+          <img src="/frankydrama/press/thumbs/frankydrama5.jpg" width="900" height="562" alt="frankydrama press photo 5" decoding="async">
+          <span class="photo__meta"><span>Photo 5 ↓</span><span>1818 × 1136</span></span>
+        </a>
+        <a class="photo" href="/frankydrama/press/frankydrama6.jpg" download>
+          <img src="/frankydrama/press/thumbs/frankydrama6.jpg" width="681" height="851" alt="frankydrama press photo 6" decoding="async">
+          <span class="photo__meta"><span>Photo 6 ↓</span><span>681 × 851</span></span>
+        </a>
+        <a class="photo" href="/frankydrama/press/frankydrama7.jpg" download>
+          <img src="/frankydrama/press/thumbs/frankydrama7.jpg" width="681" height="851" alt="frankydrama press photo 7" decoding="async">
+          <span class="photo__meta"><span>Photo 7 ↓</span><span>681 × 851</span></span>
+        </a>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <a href="/frankydrama">criminalcrisis.com/frankydrama</a>
+    </footer>
+  </main>
+</body>
+</html>
