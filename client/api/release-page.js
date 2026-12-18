@@ -432,8 +432,8 @@ export default async function handler(req, res) {
     const release = await response.json();
 
     // Same policy as the link pages: instant from the CDN, revalidated at most
-    // once a minute, and the last good copy survives a sleeping API for a day.
-    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=60, stale-while-revalidate=86400');
+    // once a minute, and the last good copy survives a sleeping API for a week.
+    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=60, stale-while-revalidate=604800');
     res.status(200).send(renderPage(release, canonical));
   } catch (err) {
     console.error('[release-page] could not render ' + slug + ' from the API:', err.message);

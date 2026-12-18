@@ -18,7 +18,7 @@
  * so responses are cached at Vercel's edge with a short s-maxage and a long
  * stale-while-revalidate: visitors always get HTML instantly from the CDN, the
  * origin is hit at most once a minute in the background, and if the API is
- * briefly unreachable the last good copy keeps being served for up to a day.
+ * briefly unreachable the last good copy keeps being served for up to a week.
  */
 
 const API_BASE = (
@@ -751,7 +751,7 @@ export default async function handler(req, res) {
     const page = await response.json();
 
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
-    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=60, stale-while-revalidate=86400');
+    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=60, stale-while-revalidate=604800');
     res.status(200).send(renderPage(page, canonical));
   } catch (err) {
     console.error('[link-page] could not render ' + slug + ' from the API:', err.message);
